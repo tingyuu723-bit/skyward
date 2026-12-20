@@ -1332,7 +1332,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 252138597}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 540927751}
+        m_TargetAssemblyTypeName: CharacterSelectionManager, Assembly-CSharp
+        m_MethodName: SelectBird
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 4
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &252138597
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2568,6 +2580,143 @@ Transform:
   - {fileID: 368300567}
   m_Father: {fileID: 1549817112}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &540927750
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 540927752}
+  - component: {fileID: 540927751}
+  m_Layer: 0
+  m_Name: CharacterManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &540927751
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 540927750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a58d9e9183e9d2549ba1dcac1b651459, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  birds:
+  - birdName: Pigeon
+    birdImage: {fileID: 21300000, guid: de90d0fc06454ae458cb02f906054262, type: 3}
+    groundMovement: '(4/5)
+
+      Fluid walking; high stamina'
+    flightSpeed: '(4/5)
+
+      Fast speed, excellent endurance'
+    flightControl: '(3/5)
+
+      Agile maneuvering via tail feathers; high stability'
+    fieldOfView: '(5/5)
+
+      Ultra-wide field of view of nearly 340 degrees'
+    survivalDifficulty: '(2/5)
+
+      Food is easy to obtain'
+  - birdName: Sparrow
+    birdImage: {fileID: 21300000, guid: b7ee7a237e0849a449490434713c346a, type: 3}
+    groundMovement: '(5/5)
+
+      Quick hopping and agile movement'
+    flightSpeed: '(3/5)
+
+      Fast short-distance flight'
+    flightControl: '(5/5)
+
+      Highly agile and flexible'
+    fieldOfView: '(4/5)
+
+      Wide field of view'
+    survivalDifficulty: '(2/5)
+
+      Food is easy to obtain'
+  - birdName: Malayan Night Heron
+    birdImage: {fileID: 21300000, guid: ff910e62bdbf56447916b591f044eb73, type: 3}
+    groundMovement: '(5/5)
+
+      Stable walking and excellent ground movement'
+    flightSpeed: '(2/5)
+
+      Slow and steady flight'
+    flightControl: '(3/5)
+
+      Stable flight control'
+    fieldOfView: '(3/5)
+
+      Good environmental awareness'
+    survivalDifficulty: '(3/5)
+
+      Requires suitable feeding areas'
+  - birdName: Taiwan Blue Magpie
+    birdImage: {fileID: 21300000, guid: 92a1267764a8cbe448fc0487076dd282, type: 3}
+    groundMovement: '(3/5)
+
+      Moderate ground movement'
+    flightSpeed: '(4/5)
+
+      Fast and powerful flight'
+    flightControl: '(4/5)
+
+      Excellent balance and maneuverability'
+    fieldOfView: '(4/5)
+
+      Wide field of view'
+    survivalDifficulty: '(3/5)
+
+      Requires diverse food sources'
+  - birdName: Hummingbird
+    birdImage: {fileID: 21300000, guid: d32ad79d3b8e9ab40a8c017c92f14215, type: 3}
+    groundMovement: '(1/5)
+
+      Limited ground movement'
+    flightSpeed: '(5/5)
+
+      Extremely fast flight'
+    flightControl: '(5/5)
+
+      Excellent hovering and flight control'
+    fieldOfView: '(3/5)
+
+      Good visual tracking'
+    survivalDifficulty: '(5/5)
+
+      Requires frequent feeding'
+  displayImage: {fileID: 1378676401}
+  displayName: {fileID: 559061110}
+  groundMovementText: {fileID: 1896410037}
+  flightSpeedText: {fileID: 1363436769}
+  flightControlText: {fileID: 368300568}
+  fieldOfViewText: {fileID: 719322562}
+  survivalDifficultyText: {fileID: 571473677}
+--- !u!4 &540927752
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 540927750}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1178.6442, y: 101, z: 959}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &559061108
 GameObject:
   m_ObjectHideFlags: 0
@@ -2595,7 +2744,7 @@ RectTransform:
   m_GameObject: {fileID: 559061108}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.13, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1549817112}
@@ -2955,7 +3104,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 663502633}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 540927751}
+        m_TargetAssemblyTypeName: CharacterSelectionManager, Assembly-CSharp
+        m_MethodName: SelectBird
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 2
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &663502633
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3339,7 +3500,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 748666811}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 540927751}
+        m_TargetAssemblyTypeName: CharacterSelectionManager, Assembly-CSharp
+        m_MethodName: SelectBird
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &748666811
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3460,7 +3633,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 804660795}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 540927751}
+        m_TargetAssemblyTypeName: CharacterSelectionManager, Assembly-CSharp
+        m_MethodName: SelectBird
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &804660795
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4055,7 +4240,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1201773468}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 540927751}
+        m_TargetAssemblyTypeName: CharacterSelectionManager, Assembly-CSharp
+        m_MethodName: Next
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1201773468
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5153,7 +5350,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1774129442}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 540927751}
+        m_TargetAssemblyTypeName: CharacterSelectionManager, Assembly-CSharp
+        m_MethodName: SelectBird
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 3
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1774129442
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5717,3 +5926,4 @@ SceneRoots:
   - {fileID: 56952218}
   - {fileID: 435485914}
   - {fileID: 1227611790}
+  - {fileID: 540927752}
